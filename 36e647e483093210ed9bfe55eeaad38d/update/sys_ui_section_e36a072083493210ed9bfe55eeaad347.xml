@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="e36a072083493210ed9bfe55eeaad347" sys_domain="global" table="x_1606613_vineet_g_gym_members" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_emergency_contact_name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>ff6a072083493210ed9bfe55eeaad359</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_email</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>bf6a072083493210ed9bfe55eeaad35b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_face_encoding</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>7b6a072083493210ed9bfe55eeaad35c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>376a072083493210ed9bfe55eeaad35d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_member_id</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>ff6a072083493210ed9bfe55eeaad35d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_emergency_contact_phone</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>bb6a072083493210ed9bfe55eeaad35e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>776a072083493210ed9bfe55eeaad35f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_phone</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>336a072083493210ed9bfe55eeaad360</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>fb6a072083493210ed9bfe55eeaad360</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_first_name</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>b76a072083493210ed9bfe55eeaad361</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_membership_start_date</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>736a072083493210ed9bfe55eeaad362</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_medical_conditions</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>3f6a072083493210ed9bfe55eeaad362</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>f76a072083493210ed9bfe55eeaad363</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_date_of_birth</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>b36a072083493210ed9bfe55eeaad364</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_membership_type</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>7f6a072083493210ed9bfe55eeaad364</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>3b6a072083493210ed9bfe55eeaad365</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_is_active</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>f36a072083493210ed9bfe55eeaad366</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_id>bf6a072083493210ed9bfe55eeaad366</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_last_name</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:20</sys_created_on>
+            <sys_id>7b6a072083493210ed9bfe55eeaad367</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_membership_end_date</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:20</sys_created_on>
+            <sys_id>376a072083493210ed9bfe55eeaad368</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>x_1606613_vineet_g_profile_photo</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:20</sys_created_on>
+            <sys_id>ff6a072083493210ed9bfe55eeaad368</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1606613_vineet_g_gym_members" sys_domain="global" view="Default view">e36a072083493210ed9bfe55eeaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1606613_vineet_g_gym_members</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-03 14:05:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e36a072083493210ed9bfe55eeaad347</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1606613_vineet_g_gym_members</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Vineet Gym" source="x_1606613_vineet_g">36e647e483093210ed9bfe55eeaad38d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Vineet Gym">36e647e483093210ed9bfe55eeaad38d</sys_scope>
+            <sys_update_name>sys_ui_section_e36a072083493210ed9bfe55eeaad347</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-03 14:05:19</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

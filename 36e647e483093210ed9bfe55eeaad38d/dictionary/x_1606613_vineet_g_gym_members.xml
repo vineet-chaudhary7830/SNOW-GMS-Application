@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="a53a0bec83093210ed9bfe55eeaad3de" label="Gym Members" max_length="40" name="x_1606613_vineet_g_gym_members" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Emergency Contact Name" max_length="200" name="x_1606613_vineet_g_emergency_contact_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Email" mandatory="true" max_length="255" name="x_1606613_vineet_g_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Face Encoding Data" max_length="4000" name="x_1606613_vineet_g_face_encoding" read_only="true" type="string"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Member ID" mandatory="true" max_length="50" name="x_1606613_vineet_g_member_id" read_only="true" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Emergency Contact Phone" max_length="20" name="x_1606613_vineet_g_emergency_contact_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Phone Number" max_length="20" name="x_1606613_vineet_g_phone" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="First Name" mandatory="true" max_length="100" name="x_1606613_vineet_g_first_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Membership Start Date" mandatory="true" max_length="40" name="x_1606613_vineet_g_membership_start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Medical Conditions" max_length="1000" name="x_1606613_vineet_g_medical_conditions" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Date of Birth" max_length="40" name="x_1606613_vineet_g_date_of_birth" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="basic" label="Membership Type" max_length="40" name="x_1606613_vineet_g_membership_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Student" sequence="3" value="student"/>
+                <element inactive_on_update="false" label="Basic" sequence="0" value="basic"/>
+                <element inactive_on_update="false" label="Premium" sequence="1" value="premium"/>
+                <element inactive_on_update="false" label="VIP" sequence="2" value="vip"/>
+            </choice>
+        </element>
+        <element default="true" label="Active Member" max_length="40" name="x_1606613_vineet_g_is_active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Last Name" mandatory="true" max_length="100" name="x_1606613_vineet_g_last_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Membership End Date" mandatory="true" max_length="40" name="x_1606613_vineet_g_membership_end_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Profile Photo URL" max_length="500" name="x_1606613_vineet_g_profile_photo" type="string"/>
+    </element>
+</database>

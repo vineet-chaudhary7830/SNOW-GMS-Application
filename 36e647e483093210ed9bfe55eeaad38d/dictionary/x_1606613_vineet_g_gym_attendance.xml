@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="793a4bec83093210ed9bfe55eeaad34f" label="Gym Attendance" max_length="40" name="x_1606613_vineet_g_gym_attendance" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Check Out Time" max_length="40" name="x_1606613_vineet_g_check_out_time" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" display="true" label="Member" mandatory="true" max_length="32" name="x_1606613_vineet_g_member" reference="x_1606613_vineet_g_gym_members" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="main_entrance" label="Entry Location" max_length="40" name="x_1606613_vineet_g_location" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Pool Area" sequence="3" value="pool_area"/>
+                <element inactive_on_update="false" label="Main Entrance" sequence="0" value="main_entrance"/>
+                <element inactive_on_update="false" label="Side Entrance" sequence="1" value="side_entrance"/>
+                <element inactive_on_update="false" label="Gym Floor" sequence="2" value="gym_floor"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Attendance Photo URL" max_length="500" name="x_1606613_vineet_g_attendance_photo" type="string"/>
+        <element default="true" label="Validated Entry" max_length="40" name="x_1606613_vineet_g_is_validated" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="500" name="x_1606613_vineet_g_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Recognition Confidence %" max_length="10" name="x_1606613_vineet_g_recognition_confidence" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" default="check_in" label="Attendance Type" max_length="40" name="x_1606613_vineet_g_attendance_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Check In" sequence="0" value="check_in"/>
+                <element inactive_on_update="false" label="Check Out" sequence="1" value="check_out"/>
+                <element inactive_on_update="false" label="Manual Entry" sequence="2" value="manual"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Check In Time" mandatory="true" max_length="40" name="x_1606613_vineet_g_check_in_time" type="glide_date_time"/>
+        <index name="index">
+            <element name="x_1606613_vineet_g_member"/>
+        </index>
+    </element>
+</database>
